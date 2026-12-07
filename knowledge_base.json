@@ -1,0 +1,519 @@
+{
+ "topics": [
+  {
+   "key": "robotics",
+   "title": "Robotic harvesting with 6-axis arms",
+   "blurb": "The roof greenhouse uses two kinds of 6-DOF arm. Inverted arms ride ceiling rails so visitors keep the floor; dual-cart harvesters ride the heating-pipe rails between trellised crops and pick with vacuum suction, the approach Four Growers commercialised. A fixed arm at the hub shuffles crates into the produce lift to the cafeteria.",
+   "links": [
+    {
+     "title": "Farm to Fleet: Engineering the Future of Robotic Greenhouse Harvesting (Four Growers GR-200)",
+     "source": "Beckhoff case study, 2026",
+     "url": "https://www.beckhoff.com/en-au/company/applications-and-references/farm-to-fleet-engineering-the-future-of-robotic-greenhouse-harvesting.html",
+     "kind": "article"
+    },
+    {
+     "title": "Autonomous greenhouse tomato harvesting: rail-guided base + 6-DOF arm",
+     "source": "Agriculture 16(8):847, 2026",
+     "url": "https://doi.org/10.3390/agriculture16080847",
+     "kind": "paper"
+    },
+    {
+     "title": "A Survey of Robotic Harvesting Systems and Enabling Technologies (Droukas et al.)",
+     "source": "J. Intelligent & Robotic Systems, 2023",
+     "url": "https://doi.org/10.1007/s10846-022-01793-z",
+     "kind": "paper"
+    },
+    {
+     "title": "Towards Autonomous Selective Harvesting: a review",
+     "source": "arXiv 2304.09617",
+     "url": "https://arxiv.org/abs/2304.09617",
+     "kind": "paper"
+    },
+    {
+     "title": "Flora robotica: plants and distributed robots as architecture (Hamann et al.)",
+     "source": "arXiv 1709.04291, 2017",
+     "url": "https://arxiv.org/abs/1709.04291",
+     "kind": "paper"
+    },
+    {
+     "title": "COMPAS FAB: robotic fabrication planning for ABB/UR arms",
+     "source": "Gramazio Kohler Research (GitHub)",
+     "url": "https://github.com/compas-dev/compas_fab",
+     "kind": "tool"
+    },
+    {
+     "title": "FarmBot (open-source CNC farming)",
+     "source": "FAO Agritech Observatory",
+     "url": "https://agritechobservatory.review.fao.org/en/farmbot",
+     "kind": "project"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Inverted rail arms and pipe-rail harvesters in the roof greenhouse",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_greenhouse_interior"
+    },
+    {
+     "caption": "ABB IRB 140 six-axis arm",
+     "credit": "Elvira-Ortiz et al., CC BY 4.0 \u00b7 Wikimedia Commons (licence on file page)",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ABB-IRB-140-home-position.jpg?width=1024",
+     "page": "https://commons.wikimedia.org/wiki/File:ABB-IRB-140-home-position.jpg",
+     "resource": ""
+    },
+    {
+     "caption": "Trellised greenhouse tomatoes",
+     "credit": "Rick Obst, CC BY 2.0 \u00b7 Wikimedia Commons (licence on file page)",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomatoes_in_Greenhouse_(28244946782).jpg?width=1024",
+     "page": "https://commons.wikimedia.org/wiki/File:Tomatoes_in_Greenhouse_(28244946782).jpg",
+     "resource": ""
+    }
+   ]
+  },
+  {
+   "key": "printed_concrete",
+   "title": "3D-printed concrete and bioreceptive walls",
+   "blurb": "Every wall, planter, pier and tree column is modelled as extruded concrete in 50 mm beads. The bead ridges are left exposed and the mix is assumed bioreceptive, so moss and small flowers can colonise the surface without a separate green-wall system.",
+   "links": [
+    {
+     "title": "3D printing using concrete extrusion: a roadmap for research (Buswell et al.)",
+     "source": "Cement and Concrete Research 112, 2018",
+     "url": "https://doi.org/10.1016/j.cemconres.2018.05.006",
+     "kind": "paper"
+    },
+    {
+     "title": "Bioreceptive concrete: state of the art (Veeger, Nabbe, Jonkers & Ottel\u00e9)",
+     "source": "HERON 68(1), 2023",
+     "url": "https://pure.tudelft.nl/ws/portalfiles/portal/180904965/4.pdf",
+     "kind": "paper"
+    },
+    {
+     "title": "Bioreceptive design (Cruz & Beckett)",
+     "source": "Architectural Research Quarterly, 2016",
+     "url": "https://discovery.ucl.ac.uk/10047778/1/160304_CruzBeckett_final%20submission_2.pdf",
+     "kind": "paper"
+    },
+    {
+     "title": "Living concrete",
+     "source": "The Bartlett Review, UCL",
+     "url": "https://www.ucl.ac.uk/bartlett/ideas/bartlett-review/living-concrete",
+     "kind": "article"
+    },
+    {
+     "title": "Scaling up mycelium architecture with digital fabrication (Gan et al.)",
+     "source": "Biomimetics 7(2):44, 2022",
+     "url": "https://www.mdpi.com/2313-7673/7/2/44",
+     "kind": "paper"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Printed corner pier with bubble windows and climbers",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_corner_pier"
+    },
+    {
+     "caption": "TU/e concrete printer",
+     "credit": "Misanthropic One via Flickr, CC BY \u00b7 Wikimedia Commons (licence on file page)",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/3D_Concrete_Printer.jpg?width=1024",
+     "page": "https://commons.wikimedia.org/wiki/File:3D_Concrete_Printer.jpg",
+     "resource": ""
+    },
+    {
+     "caption": "3D-printed house, Wallenhausen",
+     "credit": "Looniverse \u00b7 Wikimedia Commons (licence on file page)",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/3D-Druck-Haus_Wallenhausen_02.jpg?width=1024",
+     "page": "https://commons.wikimedia.org/wiki/File:3D-Druck-Haus_Wallenhausen_02.jpg",
+     "resource": ""
+    }
+   ]
+  },
+  {
+   "key": "tree_columns",
+   "title": "Structure as printed trees",
+   "blurb": "Columns are printed as trees: a flared root, a ridged trunk and branches that fork to carry the slab on cone-shaped pads. Fruit grows from printed cups on the branches. The idea borrows from Baubotanik, where living trees become structure, and from branching form-found structures.",
+   "links": [
+    {
+     "title": "Living systems: designing growth in Baubotanik (Ludwig, Schwertfeger & Storz)",
+     "source": "Architectural Design, 2012",
+     "url": "https://portal.fis.tum.de/en/publications/living-systems-designing-growth-in-baubotanik/",
+     "kind": "paper"
+    },
+    {
+     "title": "Baubotanik Tower, Wald-Ried",
+     "source": "TU Munich, GTLA",
+     "url": "https://www.arc.ed.tum.de/en/gtla/research/experimental-buildings/baubotanik-tower/",
+     "kind": "project"
+    },
+    {
+     "title": "Blue-green architecture (Well & Ludwig)",
+     "source": "Frontiers of Architectural Research 9(1), 2020",
+     "url": "https://doi.org/10.1016/j.foar.2019.11.001",
+     "kind": "paper"
+    },
+    {
+     "title": "MycoTree: a structure grown from mycelium (KIT + ETH Block Research Group)",
+     "source": "Dezeen, 2017",
+     "url": "https://www.dezeen.com/2017/09/04/mycotree-dirk-hebel-philippe-block-mushroom-mycelium-building-structure-seoul-biennale/",
+     "kind": "article"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Tree columns and the central tree in the pavilion",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_central_tree"
+    },
+    {
+     "caption": "Supertree Grove, Gardens by the Bay",
+     "credit": "Maksym Kozlenko \u00b7 Wikimedia Commons (licence on file page)",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-04-03_Supertree_Grove,_Gardens_by_the_Bay_15.jpg?width=1024",
+     "page": "https://commons.wikimedia.org/wiki/File:2016-04-03_Supertree_Grove,_Gardens_by_the_Bay_15.jpg",
+     "resource": ""
+    }
+   ]
+  },
+  {
+   "key": "central_tree",
+   "title": "The giant central tree",
+   "blurb": "Reception is built around one huge printed tree. It rises through circular openings in each floor, carries the roof slab with its branches and the spiral with printed brackets, and holds hundreds of printed cups for epiphytes: orchids, bromeliads, staghorn ferns, pitcher plants, air plants and jade vine.",
+   "links": [
+    {
+     "title": "Living systems: designing growth in Baubotanik",
+     "source": "Architectural Design, 2012",
+     "url": "https://portal.fis.tum.de/en/publications/living-systems-designing-growth-in-baubotanik/",
+     "kind": "paper"
+    },
+    {
+     "title": "Vertical Forest (Bosco Verticale)",
+     "source": "Stefano Boeri Architetti",
+     "url": "https://www.stefanoboeriarchitetti.net/en/project/vertical-forest/",
+     "kind": "project"
+    },
+    {
+     "title": "Bioreceptive design (Cruz & Beckett)",
+     "source": "ARQ, 2016",
+     "url": "https://discovery.ucl.ac.uk/10047778/1/160304_CruzBeckett_final%20submission_2.pdf",
+     "kind": "paper"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "The tree, spiral and reception",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_central_tree"
+    },
+    {
+     "caption": "The void from the third floor",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_void_upper"
+    },
+    {
+     "caption": "Supertree Grove, Singapore",
+     "credit": "Maksym Kozlenko \u00b7 Wikimedia Commons (licence on file page)",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-04-03_Supertree_Grove,_Gardens_by_the_Bay_15.jpg?width=1024",
+     "page": "https://commons.wikimedia.org/wiki/File:2016-04-03_Supertree_Grove,_Gardens_by_the_Bay_15.jpg",
+     "resource": ""
+    }
+   ]
+  },
+  {
+   "key": "plant_integration",
+   "title": "Plants grown into the building",
+   "blurb": "Planting is never a separate pot on a shelf: printed troughs grow out of each floor line on cove corbels, vines hang to just above the windows below, climbers wrap the walls, and moss lives in the print beads. Inside, planters are printed with the same beads.",
+   "links": [
+    {
+     "title": "Vertical Forest (Bosco Verticale), Milan",
+     "source": "Stefano Boeri Architetti",
+     "url": "https://www.stefanoboeriarchitetti.net/en/project/vertical-forest/",
+     "kind": "project"
+    },
+    {
+     "title": "Case study: Bosco Verticale",
+     "source": "AIPH Green City guidelines",
+     "url": "https://aiph.org/green-city/guidelines/case-studies/case-studies-bosco-verticale-milan/",
+     "kind": "article"
+    },
+    {
+     "title": "Vertical Greenery: evaluating the vegetation of the Bosco Verticale (Giacomello & Valagussa)",
+     "source": "CTBUH, 2015",
+     "url": "https://issuu.com/ctbuh/docs/vertical_greenery",
+     "kind": "paper"
+    },
+    {
+     "title": "Bioreceptive concrete: state of the art",
+     "source": "HERON 68(1), 2023",
+     "url": "https://pure.tudelft.nl/ws/portalfiles/portal/180904965/4.pdf",
+     "kind": "paper"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Troughs, hanging vines and bubble windows",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_facade_closeup"
+    },
+    {
+     "caption": "Bosco Verticale in the Milan skyline",
+     "credit": "Daniel Case \u00b7 Wikimedia Commons (licence on file page)",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milan_skyline_with_Unicredit_Tower_and_Bosco_Verticale.jpg?width=1024",
+     "page": "https://commons.wikimedia.org/wiki/File:Milan_skyline_with_Unicredit_Tower_and_Bosco_Verticale.jpg",
+     "resource": ""
+    }
+   ]
+  },
+  {
+   "key": "agrivoltaics",
+   "title": "Bubble canopy with PV glass (agrivoltaics)",
+   "blurb": "The roof greenhouse is covered by 3 m bays, each a palette-coloured square frame holding a hemisphere. About 45% of the hemispheres are semi-transparent PV glass, so the canopy makes electricity while still passing growing light to the crops.",
+   "links": [
+    {
+     "title": "Semitransparent OPV and perovskite PV for greenhouse agrivoltaics",
+     "source": "Energy Advances, 2025",
+     "url": "https://pubs.rsc.org/en/content/articlepdf/2025/ya/d4ya00492b",
+     "kind": "paper"
+    },
+    {
+     "title": "A comprehensive review of agrivoltaics (Sollazzo et al.)",
+     "source": "Sustainability 17(5), 2025",
+     "url": "https://mdpi.com/2071-1050/17/5/2206",
+     "kind": "paper"
+    },
+    {
+     "title": "An overview on BIPV: technological solutions, modeling and control (Belloni et al.)",
+     "source": "Energy & Buildings 324, 2024",
+     "url": "https://doi.org/10.1016/j.enbuild.2024.114867",
+     "kind": "paper"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "The bubble canopy from above",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_aerial_roof_dome"
+    },
+    {
+     "caption": "Fraunhofer ISE agrivoltaics pilot, Heggelbach",
+     "credit": "Tobi Kellner \u00b7 Wikimedia Commons (licence on file page)",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agrivoltaics_pilot_plant_at_Heggelbach_Farm_in_Germany_5.jpg?width=1024",
+     "page": "https://commons.wikimedia.org/wiki/File:Agrivoltaics_pilot_plant_at_Heggelbach_Farm_in_Germany_5.jpg",
+     "resource": ""
+    }
+   ]
+  },
+  {
+   "key": "rooftop_greenhouse",
+   "title": "Building-integrated rooftop greenhouse",
+   "blurb": "The block roof is a productive greenhouse coupled to the building below: it can take waste heat and CO2-rich exhaust air and give back food. Harvest goes straight down a printed lift to the cafeteria.",
+   "links": [
+    {
+     "title": "Building-integrated rooftop greenhouses (Nadal et al.)",
+     "source": "Applied Energy 187, 2017",
+     "url": "https://upcommons.upc.edu/entities/publication/cec9282b-468b-448b-bd2c-e8d92129cc77/full",
+     "kind": "paper"
+    },
+    {
+     "title": "Quantifying energy symbiosis of building-integrated agriculture (Mu\u00f1oz-Liesa et al.)",
+     "source": "UPCommons",
+     "url": "https://upcommons.upc.edu/entities/publication/e178dfab-faf0-464c-bcc3-e5df8767f3ce/full",
+     "kind": "paper"
+    },
+    {
+     "title": "ICTA-ICP rooftop greenhouse lab: closing metabolic flows",
+     "source": "CORE",
+     "url": "https://core.ac.uk/works/79992310",
+     "kind": "paper"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Inside the roof greenhouse",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_greenhouse_interior"
+    },
+    {
+     "caption": "Lufa Farms rooftop greenhouse, Montreal",
+     "credit": "Fadi Hage \u00b7 Wikimedia Commons (licence on file page)",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lufa_Farms_Aerial_view_of_Montreal_rooftop_greenhouse6.jpg?width=1024",
+     "page": "https://commons.wikimedia.org/wiki/File:Lufa_Farms_Aerial_view_of_Montreal_rooftop_greenhouse6.jpg",
+     "resource": ""
+    }
+   ]
+  },
+  {
+   "key": "bubble_windows",
+   "title": "Bubble windows and the Schuiten palette",
+   "blurb": "Every window is the same 2.6 m glass hemisphere set in a 3.1 m square frame, centred on its floor. Frame colours are sampled from Luc Schuiten's panorama of Strasbourg in 2100. Frames stand 30 mm proud of the wall so the colour reads as its own surface.",
+   "links": [
+    {
+     "title": "Storytelling: Andrew Sage and John Threat (reference artwork page)",
+     "source": "Hauser & Wirth / Ursula",
+     "url": "https://www.hauserwirth.com/ursula/storytelling-andrew-sage-and-john-threat/",
+     "kind": "article"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "Bubble windows and frames",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_facade_closeup"
+    },
+    {
+     "caption": "The tower from the south",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_exterior_sketch_view"
+    }
+   ]
+  },
+  {
+   "key": "circulation",
+   "title": "Spiral stair and moving walkways",
+   "blurb": "A printed helix winds around the central tree. The inner lane is a timber stair; the two outer lanes are inclined moving walkways side by side (one up, one down), held near 10 degrees so they stay within the usual limit for inclined moving walks. Each floor gets a landing bridge through a glass and printed-concrete railing.",
+   "links": [],
+   "photos": [
+    {
+     "caption": "The spiral around the tree",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_central_tree"
+    },
+    {
+     "caption": "Landing and railing on the third floor",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_void_upper"
+    }
+   ]
+  },
+  {
+   "key": "doors",
+   "title": "Automatic doors",
+   "blurb": "Sensor-activated sliding glass doors open from the tower onto the roof greenhouse and from the observatory onto the tower-top garden. The observatory doors sit in round-arched portals printed in the same beads as the walls, with a palette-coloured arch band.",
+   "links": [],
+   "photos": [
+    {
+     "caption": "Arched observatory door",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_obs_door"
+    }
+   ]
+  },
+  {
+   "key": "observatory",
+   "title": "Glass observatory",
+   "blurb": "A 13 m glass dome on a printed drum crowns the tower. Its lowest tier is PV glass; inside are a fork-mounted telescope, benches and a ring planter, with a spiral stair from the office floor below.",
+   "links": [],
+   "photos": [
+    {
+     "caption": "The dome and its arched doors",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_obs_door"
+    },
+    {
+     "caption": "Tower-top garden",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_tower_garden"
+    }
+   ]
+  },
+  {
+   "key": "interiors",
+   "title": "Interiors and the owner's office",
+   "blurb": "Printed benches curl around tables on every floor. The top floor is the owner's office: a curved printed desk, bookshelves on the core, a lounge on a palette-tile rug, ceiling coffers with round lights, and planters on every window wall.",
+   "links": [],
+   "photos": [
+    {
+     "caption": "The owner's office",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_office"
+    }
+   ]
+  },
+  {
+   "key": "park",
+   "title": "The neighbourhood park",
+   "blurb": "Across the street, a public park uses the tower's language: fruit trees in printed ring planters, printed flower beds, ponds with printed rims and a glass bubble pavilion on printed columns.",
+   "links": [
+    {
+     "title": "Case study: Bosco Verticale",
+     "source": "AIPH Green City guidelines",
+     "url": "https://aiph.org/green-city/guidelines/case-studies/case-studies-bosco-verticale-milan/",
+     "kind": "article"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "The tower, the park and the city blocks",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_city_aerial"
+    }
+   ]
+  },
+  {
+   "key": "about_ar",
+   "title": "How this AR view works",
+   "blurb": "The headset's passthrough camera finds the six ArUco markers on the printed sheet, solves the sheet's position from their corners, averages about 15 good frames, and locks the model to the sheet. Hover a fingertip over something, touch it, or point at it to open its panel.",
+   "links": [
+    {
+     "title": "Automatic generation and detection of highly reliable fiducial markers under occlusion (Garrido-Jurado et al.)",
+     "source": "Pattern Recognition 47(6), 2014",
+     "url": "https://doi.org/10.1016/j.patcog.2014.01.005",
+     "kind": "paper"
+    },
+    {
+     "title": "Speeded up detection of squared fiducial markers (Romero-Ramirez et al.)",
+     "source": "Image and Vision Computing 76, 2018",
+     "url": "https://doi.org/10.1016/j.imavis.2018.05.004",
+     "kind": "paper"
+    },
+    {
+     "title": "Passthrough Camera API in Unity",
+     "source": "Meta developer docs",
+     "url": "https://developers.meta.com/horizon/documentation/unity/unity-pca-documentation",
+     "kind": "tool"
+    }
+   ],
+   "photos": [
+    {
+     "caption": "The full model",
+     "credit": "Render of this model",
+     "url": "",
+     "page": "",
+     "resource": "SolarpunkAR/Photos/render_city_aerial"
+    }
+   ]
+  }
+ ]
+}

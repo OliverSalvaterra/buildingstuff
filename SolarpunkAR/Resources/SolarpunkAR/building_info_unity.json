@@ -1,0 +1,3494 @@
+{
+ "items": [
+  {
+   "id": "PIER-SW",
+   "layer": "14_Structure_CornerPiers",
+   "topics": [
+    "printed_concrete",
+    "bubble_windows"
+   ],
+   "title": "Printed corner pier",
+   "system": "Structure",
+   "summary": "The four corners of the open pavilion are thick printed-concrete piers that carry the block above. They continue the facade's printed beads and bubble windows down to the ground; the rest of the ground floor stays open between the tree columns.",
+   "spec": "4.6 x 4.6 m hollow printed shell, 0.35 m walls, one 2.6 m bubble window per outer face",
+   "reference": "Buswell et al. 2018, 3D printing using concrete extrusion",
+   "bboxMin": [
+    -18.0,
+    -18.0,
+    0.0
+   ],
+   "bboxMax": [
+    -13.4,
+    -13.4,
+    7.0
+   ]
+  },
+  {
+   "id": "PIER-SE",
+   "layer": "14_Structure_CornerPiers",
+   "topics": [
+    "printed_concrete",
+    "bubble_windows"
+   ],
+   "title": "Printed corner pier",
+   "system": "Structure",
+   "summary": "The four corners of the open pavilion are thick printed-concrete piers that carry the block above. They continue the facade's printed beads and bubble windows down to the ground; the rest of the ground floor stays open between the tree columns.",
+   "spec": "4.6 x 4.6 m hollow printed shell, 0.35 m walls, one 2.6 m bubble window per outer face",
+   "reference": "Buswell et al. 2018, 3D printing using concrete extrusion",
+   "bboxMin": [
+    13.4,
+    -18.0,
+    0.0
+   ],
+   "bboxMax": [
+    18.0,
+    -13.4,
+    7.0
+   ]
+  },
+  {
+   "id": "PIER-NE",
+   "layer": "14_Structure_CornerPiers",
+   "topics": [
+    "printed_concrete",
+    "bubble_windows"
+   ],
+   "title": "Printed corner pier",
+   "system": "Structure",
+   "summary": "The four corners of the open pavilion are thick printed-concrete piers that carry the block above. They continue the facade's printed beads and bubble windows down to the ground; the rest of the ground floor stays open between the tree columns.",
+   "spec": "4.6 x 4.6 m hollow printed shell, 0.35 m walls, one 2.6 m bubble window per outer face",
+   "reference": "Buswell et al. 2018, 3D printing using concrete extrusion",
+   "bboxMin": [
+    13.4,
+    13.4,
+    0.0
+   ],
+   "bboxMax": [
+    18.0,
+    18.0,
+    7.0
+   ]
+  },
+  {
+   "id": "PIER-NW",
+   "layer": "14_Structure_CornerPiers",
+   "topics": [
+    "printed_concrete",
+    "bubble_windows"
+   ],
+   "title": "Printed corner pier",
+   "system": "Structure",
+   "summary": "The four corners of the open pavilion are thick printed-concrete piers that carry the block above. They continue the facade's printed beads and bubble windows down to the ground; the rest of the ground floor stays open between the tree columns.",
+   "spec": "4.6 x 4.6 m hollow printed shell, 0.35 m walls, one 2.6 m bubble window per outer face",
+   "reference": "Buswell et al. 2018, 3D printing using concrete extrusion",
+   "bboxMin": [
+    -18.0,
+    13.4,
+    0.0
+   ],
+   "bboxMax": [
+    -13.4,
+    18.0,
+    7.0
+   ]
+  },
+  {
+   "id": "WIN-001",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is clay from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -16.946,
+    -19.39,
+    8.2
+   ],
+   "bboxMax": [
+    -13.846,
+    -17.6,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-002",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is plum from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -9.53,
+    -19.39,
+    8.2
+   ],
+   "bboxMax": [
+    -6.43,
+    -17.6,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-003",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is oxblood from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -2.118,
+    -19.39,
+    8.2
+   ],
+   "bboxMax": [
+    0.982,
+    -17.6,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-004",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is sage from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    4.098,
+    -19.39,
+    8.2
+   ],
+   "bboxMax": [
+    7.198,
+    -17.6,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-005",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is terracotta from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    11.264,
+    -19.39,
+    8.2
+   ],
+   "bboxMax": [
+    14.364,
+    -17.6,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-006",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is straw from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -15.985,
+    -19.39,
+    12.7
+   ],
+   "bboxMax": [
+    -12.885,
+    -17.6,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-007",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is straw from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -11.2,
+    -19.39,
+    12.7
+   ],
+   "bboxMax": [
+    -8.1,
+    -17.6,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-008",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is clay from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -5.69,
+    -19.39,
+    12.7
+   ],
+   "bboxMax": [
+    -2.59,
+    -17.6,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-009",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is straw from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    0.414,
+    -19.39,
+    12.7
+   ],
+   "bboxMax": [
+    3.514,
+    -17.6,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-010",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is violet from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    13.596,
+    -19.39,
+    12.7
+   ],
+   "bboxMax": [
+    16.696,
+    -17.6,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-011",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is ochre from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -16.594,
+    -19.39,
+    17.2
+   ],
+   "bboxMax": [
+    -13.494,
+    -17.6,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-012",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is plum from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -10.731,
+    -19.39,
+    17.2
+   ],
+   "bboxMax": [
+    -7.631,
+    -17.6,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-013",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is clay from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -2.353,
+    -19.39,
+    17.2
+   ],
+   "bboxMax": [
+    0.747,
+    -17.6,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-014",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is clay from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    5.781,
+    -19.39,
+    17.2
+   ],
+   "bboxMax": [
+    8.881,
+    -17.6,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-015",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is straw from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    13.019,
+    -19.39,
+    17.2
+   ],
+   "bboxMax": [
+    16.119,
+    -17.6,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-016",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is plum from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    17.6,
+    -16.611,
+    8.2
+   ],
+   "bboxMax": [
+    19.39,
+    -13.511,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-017",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is violet from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    17.6,
+    -3.08,
+    8.2
+   ],
+   "bboxMax": [
+    19.39,
+    0.02,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-018",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is plum from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    17.6,
+    1.498,
+    8.2
+   ],
+   "bboxMax": [
+    19.39,
+    4.598,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-019",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is sage from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    17.6,
+    6.182,
+    8.2
+   ],
+   "bboxMax": [
+    19.39,
+    9.282,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-020",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is plum from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    17.6,
+    10.799,
+    8.2
+   ],
+   "bboxMax": [
+    19.39,
+    13.899,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-021",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is plum from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    17.6,
+    -15.642,
+    12.7
+   ],
+   "bboxMax": [
+    19.39,
+    -12.542,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-022",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is sage from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    17.6,
+    -11.321,
+    12.7
+   ],
+   "bboxMax": [
+    19.39,
+    -8.221,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-023",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is oxblood from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    17.6,
+    -5.158,
+    12.7
+   ],
+   "bboxMax": [
+    19.39,
+    -2.058,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-024",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is terracotta from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    17.6,
+    0.061,
+    12.7
+   ],
+   "bboxMax": [
+    19.39,
+    3.161,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-025",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is violet from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    17.6,
+    12.825,
+    12.7
+   ],
+   "bboxMax": [
+    19.39,
+    15.925,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-026",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is ochre from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    17.6,
+    -14.47,
+    17.2
+   ],
+   "bboxMax": [
+    19.39,
+    -11.37,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-027",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is plum from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    17.6,
+    0.314,
+    17.2
+   ],
+   "bboxMax": [
+    19.39,
+    3.414,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-028",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is oxblood from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    17.6,
+    6.433,
+    17.2
+   ],
+   "bboxMax": [
+    19.39,
+    9.533,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-029",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is ochre from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    17.6,
+    11.346,
+    17.2
+   ],
+   "bboxMax": [
+    19.39,
+    14.446,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-030",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is ochre from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    13.911,
+    17.6,
+    8.2
+   ],
+   "bboxMax": [
+    17.011,
+    19.39,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-031",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is terracotta from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    8.987,
+    17.6,
+    8.2
+   ],
+   "bboxMax": [
+    12.087,
+    19.39,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-032",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is plum from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -4.606,
+    17.6,
+    8.2
+   ],
+   "bboxMax": [
+    -1.506,
+    19.39,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-033",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is terracotta from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -9.259,
+    17.6,
+    8.2
+   ],
+   "bboxMax": [
+    -6.159,
+    19.39,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-034",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is clay from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -13.986,
+    17.6,
+    8.2
+   ],
+   "bboxMax": [
+    -10.886,
+    19.39,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-035",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is clay from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    13.819,
+    17.6,
+    12.7
+   ],
+   "bboxMax": [
+    16.919,
+    19.39,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-036",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is violet from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    2.993,
+    17.6,
+    12.7
+   ],
+   "bboxMax": [
+    6.093,
+    19.39,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-037",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is ochre from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -1.361,
+    17.6,
+    12.7
+   ],
+   "bboxMax": [
+    1.739,
+    19.39,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-038",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is oxblood from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -9.701,
+    17.6,
+    12.7
+   ],
+   "bboxMax": [
+    -6.601,
+    19.39,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-039",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is terracotta from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -15.195,
+    17.6,
+    12.7
+   ],
+   "bboxMax": [
+    -12.095,
+    19.39,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-040",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is oxblood from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    9.802,
+    17.6,
+    17.2
+   ],
+   "bboxMax": [
+    12.902,
+    19.39,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-041",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is violet from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -5.218,
+    17.6,
+    17.2
+   ],
+   "bboxMax": [
+    -2.118,
+    19.39,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-042",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is violet from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -11.37,
+    17.6,
+    17.2
+   ],
+   "bboxMax": [
+    -8.27,
+    19.39,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-043",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is oxblood from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -15.844,
+    17.6,
+    17.2
+   ],
+   "bboxMax": [
+    -12.744,
+    19.39,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-044",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is oxblood from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    10.879,
+    8.2
+   ],
+   "bboxMax": [
+    -17.6,
+    13.979,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-045",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is terracotta from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    5.249,
+    8.2
+   ],
+   "bboxMax": [
+    -17.6,
+    8.349,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-046",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is terracotta from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    0.716,
+    8.2
+   ],
+   "bboxMax": [
+    -17.6,
+    3.816,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-047",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is clay from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    -3.778,
+    8.2
+   ],
+   "bboxMax": [
+    -17.6,
+    -0.678,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-048",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is oxblood from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    -10.962,
+    8.2
+   ],
+   "bboxMax": [
+    -17.6,
+    -7.862,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-049",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is terracotta from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +9.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    -16.221,
+    8.2
+   ],
+   "bboxMax": [
+    -17.6,
+    -13.121,
+    11.3
+   ]
+  },
+  {
+   "id": "WIN-050",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is clay from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    13.961,
+    12.7
+   ],
+   "bboxMax": [
+    -17.6,
+    17.061,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-051",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is ochre from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    5.884,
+    12.7
+   ],
+   "bboxMax": [
+    -17.6,
+    8.984,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-052",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is sage from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    -0.208,
+    12.7
+   ],
+   "bboxMax": [
+    -17.6,
+    2.892,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-053",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is sage from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +14.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    -14.464,
+    12.7
+   ],
+   "bboxMax": [
+    -17.6,
+    -11.364,
+    15.8
+   ]
+  },
+  {
+   "id": "WIN-054",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is sage from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    10.716,
+    17.2
+   ],
+   "bboxMax": [
+    -17.6,
+    13.816,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-055",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is straw from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    4.308,
+    17.2
+   ],
+   "bboxMax": [
+    -17.6,
+    7.408,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-056",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is straw from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    -2.504,
+    17.2
+   ],
+   "bboxMax": [
+    -17.6,
+    0.596,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-057",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is ochre from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    -7.881,
+    17.2
+   ],
+   "bboxMax": [
+    -17.6,
+    -4.781,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-058",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is sage from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +18.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    -13.383,
+    17.2
+   ],
+   "bboxMax": [
+    -17.6,
+    -10.283,
+    20.3
+   ]
+  },
+  {
+   "id": "WIN-059",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is oxblood from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +23.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -16.064,
+    -1.39,
+    21.7
+   ],
+   "bboxMax": [
+    -12.964,
+    0.4,
+    24.8
+   ]
+  },
+  {
+   "id": "WIN-060",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is plum from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +23.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -4.622,
+    -1.39,
+    21.7
+   ],
+   "bboxMax": [
+    -1.522,
+    0.4,
+    24.8
+   ]
+  },
+  {
+   "id": "WIN-061",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is violet from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +27.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -15.84,
+    -1.39,
+    26.2
+   ],
+   "bboxMax": [
+    -12.74,
+    0.4,
+    29.3
+   ]
+  },
+  {
+   "id": "WIN-062",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is oxblood from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +27.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -4.663,
+    -1.39,
+    26.2
+   ],
+   "bboxMax": [
+    -1.563,
+    0.4,
+    29.3
+   ]
+  },
+  {
+   "id": "WIN-063",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is plum from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +32.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -14.388,
+    -1.39,
+    30.7
+   ],
+   "bboxMax": [
+    -11.288,
+    0.4,
+    33.8
+   ]
+  },
+  {
+   "id": "WIN-064",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is oxblood from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +32.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -8.602,
+    -1.39,
+    30.7
+   ],
+   "bboxMax": [
+    -5.502,
+    0.4,
+    33.8
+   ]
+  },
+  {
+   "id": "WIN-065",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is ochre from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +36.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -17.05,
+    -1.39,
+    35.2
+   ],
+   "bboxMax": [
+    -13.95,
+    0.4,
+    38.3
+   ]
+  },
+  {
+   "id": "WIN-066",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is sage from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +36.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -12.717,
+    -1.39,
+    35.2
+   ],
+   "bboxMax": [
+    -9.617,
+    0.4,
+    38.3
+   ]
+  },
+  {
+   "id": "WIN-067",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is sage from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +36.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -8.383,
+    -1.39,
+    35.2
+   ],
+   "bboxMax": [
+    -5.283,
+    0.4,
+    38.3
+   ]
+  },
+  {
+   "id": "WIN-068",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is plum from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +36.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -4.05,
+    -1.39,
+    35.2
+   ],
+   "bboxMax": [
+    -0.95,
+    0.4,
+    38.3
+   ]
+  },
+  {
+   "id": "WIN-069",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is oxblood from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +23.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -0.4,
+    1.548,
+    21.7
+   ],
+   "bboxMax": [
+    1.39,
+    4.648,
+    24.8
+   ]
+  },
+  {
+   "id": "WIN-070",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is straw from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +23.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -0.4,
+    12.378,
+    21.7
+   ],
+   "bboxMax": [
+    1.39,
+    15.478,
+    24.8
+   ]
+  },
+  {
+   "id": "WIN-071",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is violet from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +27.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -0.4,
+    1.758,
+    26.2
+   ],
+   "bboxMax": [
+    1.39,
+    4.858,
+    29.3
+   ]
+  },
+  {
+   "id": "WIN-072",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is ochre from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +27.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -0.4,
+    12.852,
+    26.2
+   ],
+   "bboxMax": [
+    1.39,
+    15.952,
+    29.3
+   ]
+  },
+  {
+   "id": "WIN-073",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is violet from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +32.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -0.4,
+    6.726,
+    30.7
+   ],
+   "bboxMax": [
+    1.39,
+    9.826,
+    33.8
+   ]
+  },
+  {
+   "id": "WIN-074",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is terracotta from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +32.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -0.4,
+    12.837,
+    30.7
+   ],
+   "bboxMax": [
+    1.39,
+    15.937,
+    33.8
+   ]
+  },
+  {
+   "id": "WIN-075",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is violet from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +36.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -0.4,
+    0.95,
+    35.2
+   ],
+   "bboxMax": [
+    1.39,
+    4.05,
+    38.3
+   ]
+  },
+  {
+   "id": "WIN-076",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is clay from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +36.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -0.4,
+    5.283,
+    35.2
+   ],
+   "bboxMax": [
+    1.39,
+    8.383,
+    38.3
+   ]
+  },
+  {
+   "id": "WIN-077",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is plum from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +36.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -0.4,
+    9.617,
+    35.2
+   ],
+   "bboxMax": [
+    1.39,
+    12.717,
+    38.3
+   ]
+  },
+  {
+   "id": "WIN-078",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is clay from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +36.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -0.4,
+    13.95,
+    35.2
+   ],
+   "bboxMax": [
+    1.39,
+    17.05,
+    38.3
+   ]
+  },
+  {
+   "id": "WIN-079",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is oxblood from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +23.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -4.82,
+    17.6,
+    21.7
+   ],
+   "bboxMax": [
+    -1.72,
+    19.39,
+    24.8
+   ]
+  },
+  {
+   "id": "WIN-080",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is violet from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +23.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -16.894,
+    17.6,
+    21.7
+   ],
+   "bboxMax": [
+    -13.794,
+    19.39,
+    24.8
+   ]
+  },
+  {
+   "id": "WIN-081",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is sage from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +27.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -5.282,
+    17.6,
+    26.2
+   ],
+   "bboxMax": [
+    -2.182,
+    19.39,
+    29.3
+   ]
+  },
+  {
+   "id": "WIN-082",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is terracotta from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +32.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -4.464,
+    17.6,
+    30.7
+   ],
+   "bboxMax": [
+    -1.364,
+    19.39,
+    33.8
+   ]
+  },
+  {
+   "id": "WIN-083",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is clay from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +32.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -9.261,
+    17.6,
+    30.7
+   ],
+   "bboxMax": [
+    -6.161,
+    19.39,
+    33.8
+   ]
+  },
+  {
+   "id": "WIN-084",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is straw from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +36.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -4.05,
+    17.6,
+    35.2
+   ],
+   "bboxMax": [
+    -0.95,
+    19.39,
+    38.3
+   ]
+  },
+  {
+   "id": "WIN-085",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is clay from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +36.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -8.383,
+    17.6,
+    35.2
+   ],
+   "bboxMax": [
+    -5.283,
+    19.39,
+    38.3
+   ]
+  },
+  {
+   "id": "WIN-086",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is sage from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +23.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    13.71,
+    21.7
+   ],
+   "bboxMax": [
+    -17.6,
+    16.81,
+    24.8
+   ]
+  },
+  {
+   "id": "WIN-087",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is clay from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +23.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    6.53,
+    21.7
+   ],
+   "bboxMax": [
+    -17.6,
+    9.63,
+    24.8
+   ]
+  },
+  {
+   "id": "WIN-088",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is plum from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +23.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    0.953,
+    21.7
+   ],
+   "bboxMax": [
+    -17.6,
+    4.053,
+    24.8
+   ]
+  },
+  {
+   "id": "WIN-089",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is violet from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +27.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    11.833,
+    26.2
+   ],
+   "bboxMax": [
+    -17.6,
+    14.933,
+    29.3
+   ]
+  },
+  {
+   "id": "WIN-090",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is ochre from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +27.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    0.966,
+    26.2
+   ],
+   "bboxMax": [
+    -17.6,
+    4.066,
+    29.3
+   ]
+  },
+  {
+   "id": "WIN-091",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is clay from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +32.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    10.374,
+    30.7
+   ],
+   "bboxMax": [
+    -17.6,
+    13.474,
+    33.8
+   ]
+  },
+  {
+   "id": "WIN-092",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is straw from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +32.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    6.045,
+    30.7
+   ],
+   "bboxMax": [
+    -17.6,
+    9.145,
+    33.8
+   ]
+  },
+  {
+   "id": "WIN-093",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is straw from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +32.25 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    1.508,
+    30.7
+   ],
+   "bboxMax": [
+    -17.6,
+    4.608,
+    33.8
+   ]
+  },
+  {
+   "id": "WIN-094",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is plum from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +36.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    5.283,
+    35.2
+   ],
+   "bboxMax": [
+    -17.6,
+    8.383,
+    38.3
+   ]
+  },
+  {
+   "id": "WIN-095",
+   "layer": "21_Envelope_WindowFrames",
+   "topics": [
+    "bubble_windows"
+   ],
+   "title": "Hemispherical bubble window",
+   "system": "Envelope",
+   "summary": "All windows share one size and sit on the floor's centre line; this frame is ochre from the Schuiten palette.",
+   "spec": "2.6 m glass hemisphere, 3.1 m frame standing 30 mm off the wall, centre at +36.75 m",
+   "reference": "Luc Schuiten, Grand panorama of Strasbourg in year 2100 (palette)",
+   "bboxMin": [
+    -19.39,
+    0.95,
+    35.2
+   ],
+   "bboxMax": [
+    -17.6,
+    4.05,
+    38.3
+   ]
+  },
+  {
+   "id": "DOOR-S",
+   "layer": "42_AutomaticDoors",
+   "topics": [
+    "doors"
+   ],
+   "title": "Automatic door to the roof greenhouse",
+   "system": "Circulation",
+   "summary": "Sensor-activated sliding glass doors from the tower's first floor onto the robotic roof garden.",
+   "spec": "2.4 m x 2.65 m clear, oxblood printed surround",
+   "reference": "",
+   "bboxMin": [
+    -10.2,
+    -0.3,
+    21.0
+   ],
+   "bboxMax": [
+    -7.8,
+    0.4,
+    23.65
+   ]
+  },
+  {
+   "id": "DOOR-E",
+   "layer": "42_AutomaticDoors",
+   "topics": [
+    "doors"
+   ],
+   "title": "Automatic door to the roof greenhouse",
+   "system": "Circulation",
+   "summary": "Sensor-activated sliding glass doors from the tower's first floor onto the robotic roof garden.",
+   "spec": "2.4 m x 2.65 m clear, oxblood printed surround",
+   "reference": "",
+   "bboxMin": [
+    -0.4,
+    7.8,
+    21.0
+   ],
+   "bboxMax": [
+    0.3,
+    10.2,
+    23.65
+   ]
+  },
+  {
+   "id": "TREE-COLUMNS-PAVILION",
+   "layer": "10_Structure_TreeColumns",
+   "topics": [
+    "tree_columns",
+    "printed_concrete"
+   ],
+   "title": "Printed tree columns",
+   "system": "Structure",
+   "summary": "Each column is printed as a tree: a flared root, a ridged trunk and branches that fork to carry the slab above. Printed pockets on the branches grow espalier fruit; ring planters at the base feed climbers up the trunk.",
+   "spec": "12 columns, 7.0 m tall, 4-6 branches each ending in a cone bearing pad",
+   "reference": "ICD/ITKE robotic fabrication; Baubotanik (Ludwig)",
+   "bboxMin": [
+    -18.0,
+    -18.0,
+    0.0
+   ],
+   "bboxMax": [
+    18.0,
+    18.0,
+    7.0
+   ]
+  },
+  {
+   "id": "SPIRAL",
+   "layer": "43_Circulation_SpiralStairWalkways",
+   "topics": [
+    "circulation"
+   ],
+   "title": "Spiral stair and moving walkways",
+   "system": "Circulation",
+   "summary": "A printed helix winds around the central tree from the reception to the third floor. The inner lane is a timber stair; the outer lanes are a pair of inclined moving walkways (one up, one down), like an airport travelator. Printed brackets grow out of the trunk to carry the helix, and each floor has a landing bridge through the railing.",
+   "spec": "Rise 16.5 m over 3.8 turns, walkway slope about 10 deg (inclined moving walks allow up to 12 deg), lanes 1.1 + 2 x 0.75 m",
+   "reference": "EN 115-1 (escalators and moving walks)",
+   "bboxMin": [
+    -5.6,
+    -5.6,
+    0.0
+   ],
+   "bboxMax": [
+    5.6,
+    5.6,
+    17.63
+   ]
+  },
+  {
+   "id": "CENTRAL-TREE",
+   "layer": "15_Structure_CentralTree",
+   "topics": [
+    "central_tree",
+    "tree_columns"
+   ],
+   "title": "The giant printed tree",
+   "system": "Structure / Plants",
+   "summary": "The reception is built around a 2.6 m-wide printed-concrete tree that rises 18 m through circular openings in every floor. Its 12 branches carry the roof slab, its brackets carry the spiral, and 108 printed cups on the trunk hold rare epiphytes: orchids, bromeliads, staghorn ferns, pitcher plants, air plants and jade vine.",
+   "spec": "Trunk 2.6 m dia. (4.6 m at the root flare), fork at +18.4 m, void 12 m dia.",
+   "reference": "Baubotanik (Ludwig); Gardens by the Bay Supertrees; ETH Striatus printed vault",
+   "bboxMin": [
+    -8.0,
+    -8.0,
+    0.0
+   ],
+   "bboxMax": [
+    8.0,
+    8.0,
+    21.0
+   ]
+  },
+  {
+   "id": "VOID-RAILINGS",
+   "layer": "44_Circulation_VoidRailings",
+   "topics": [
+    "circulation",
+    "printed_concrete"
+   ],
+   "title": "Glass and printed-concrete void railings",
+   "system": "Safety / Plants",
+   "summary": "Each floor edge around the tree is a printed planter curb topped with a glass balustrade and timber handrail, opening only where the spiral lands.",
+   "spec": "Curb 0.55 m printed planter, glass to 1.1 m above floor",
+   "reference": "",
+   "bboxMin": [
+    -6.6,
+    -6.6,
+    7.5
+   ],
+   "bboxMax": [
+    6.6,
+    6.6,
+    17.7
+   ]
+  },
+  {
+   "id": "RECEPTION",
+   "layer": "41_Reception",
+   "topics": [
+    "central_tree"
+   ],
+   "title": "Reception at the foot of the tree",
+   "system": "Circulation",
+   "summary": "The curved desk faces the south entrance across the planted ring at the tree's base; visitors step onto the spiral from the entry landing just south of the trunk.",
+   "spec": "Timber desk, printed concrete top band",
+   "reference": "",
+   "bboxMin": [
+    -8.7,
+    -3.6,
+    0.0
+   ],
+   "bboxMax": [
+    -7.0,
+    3.6,
+    1.6
+   ]
+  },
+  {
+   "id": "SEATING-G1",
+   "layer": "45_Seating",
+   "topics": [
+    "interiors"
+   ],
+   "title": "Seating nook",
+   "system": "Interiors",
+   "summary": "A printed-concrete bench curls around a timber table, cushioned in the facade palette, with a fern in a printed pot.",
+   "spec": "Bench radius 1.25-1.9 m, seats 6-8",
+   "reference": "",
+   "bboxMin": [
+    -14.5,
+    2.5,
+    0.0
+   ],
+   "bboxMax": [
+    -10.5,
+    6.5,
+    1.0
+   ]
+  },
+  {
+   "id": "SEATING-G2",
+   "layer": "45_Seating",
+   "topics": [
+    "interiors"
+   ],
+   "title": "Seating nook",
+   "system": "Interiors",
+   "summary": "A printed-concrete bench curls around a timber table, cushioned in the facade palette, with a fern in a printed pot.",
+   "spec": "Bench radius 1.25-1.9 m, seats 6-8",
+   "reference": "",
+   "bboxMin": [
+    9.5,
+    -7.0,
+    0.0
+   ],
+   "bboxMax": [
+    13.5,
+    -3.0,
+    1.0
+   ]
+  },
+  {
+   "id": "SEATING-G3",
+   "layer": "45_Seating",
+   "topics": [
+    "interiors"
+   ],
+   "title": "Seating nook",
+   "system": "Interiors",
+   "summary": "A printed-concrete bench curls around a timber table, cushioned in the facade palette, with a fern in a printed pot.",
+   "spec": "Bench radius 1.25-1.9 m, seats 6-8",
+   "reference": "",
+   "bboxMin": [
+    2.5,
+    9.5,
+    0.0
+   ],
+   "bboxMax": [
+    6.5,
+    13.5,
+    1.0
+   ]
+  },
+  {
+   "id": "SEATING-G4",
+   "layer": "45_Seating",
+   "topics": [
+    "interiors"
+   ],
+   "title": "Seating nook",
+   "system": "Interiors",
+   "summary": "A printed-concrete bench curls around a timber table, cushioned in the facade palette, with a fern in a printed pot.",
+   "spec": "Bench radius 1.25-1.9 m, seats 6-8",
+   "reference": "",
+   "bboxMin": [
+    -9.5,
+    9.0,
+    0.0
+   ],
+   "bboxMax": [
+    -5.5,
+    13.0,
+    1.0
+   ]
+  },
+  {
+   "id": "JUNGLE-PAVILION",
+   "layer": "52_Plants_PavilionJungle",
+   "topics": [
+    "plant_integration",
+    "central_tree"
+   ],
+   "title": "Open jungle pavilion",
+   "system": "Plants",
+   "summary": "19 printed planters, three printed ponds, palms, fruit trees, ferns and flowering climbers under the tree columns, around the giant central tree.",
+   "spec": "36 x 36 m, 7.0 m clear",
+   "reference": "",
+   "bboxMin": [
+    -18.0,
+    -18.0,
+    0.0
+   ],
+   "bboxMax": [
+    18.0,
+    18.0,
+    7.0
+   ]
+  },
+  {
+   "id": "LOGGIA-01",
+   "layer": "24_Envelope_Loggias",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Garden loggia",
+   "system": "Plants / Food",
+   "summary": "Recessed terrace with a printed vegetable planter and a fruit tree in a printed pot.",
+   "spec": "7.8 x 2.6 m, floor +12.0 m",
+   "reference": "",
+   "bboxMin": [
+    4.928,
+    -18.8,
+    12.0
+   ],
+   "bboxMax": [
+    12.713,
+    -15.4,
+    15.7
+   ]
+  },
+  {
+   "id": "LOGGIA-02",
+   "layer": "24_Envelope_Loggias",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Garden loggia",
+   "system": "Plants / Food",
+   "summary": "Recessed terrace with a printed vegetable planter and a fruit tree in a printed pot.",
+   "spec": "7.2 x 2.6 m, floor +7.5 m",
+   "reference": "",
+   "bboxMin": [
+    15.4,
+    -12.617,
+    7.5
+   ],
+   "bboxMax": [
+    18.8,
+    -5.382,
+    11.2
+   ]
+  },
+  {
+   "id": "LOGGIA-03",
+   "layer": "24_Envelope_Loggias",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Garden loggia",
+   "system": "Plants / Food",
+   "summary": "Recessed terrace with a printed vegetable planter and a fruit tree in a printed pot.",
+   "spec": "7.5 x 2.6 m, floor +12.0 m",
+   "reference": "",
+   "bboxMin": [
+    15.4,
+    4.257,
+    12.0
+   ],
+   "bboxMax": [
+    18.8,
+    11.78,
+    15.7
+   ]
+  },
+  {
+   "id": "LOGGIA-04",
+   "layer": "24_Envelope_Loggias",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Garden loggia",
+   "system": "Plants / Food",
+   "summary": "Recessed terrace with a printed vegetable planter and a fruit tree in a printed pot.",
+   "spec": "6.6 x 2.6 m, floor +16.5 m",
+   "reference": "",
+   "bboxMin": [
+    15.4,
+    -8.154,
+    16.5
+   ],
+   "bboxMax": [
+    18.8,
+    -1.508,
+    20.2
+   ]
+  },
+  {
+   "id": "LOGGIA-05",
+   "layer": "24_Envelope_Loggias",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Garden loggia",
+   "system": "Plants / Food",
+   "summary": "Recessed terrace with a printed vegetable planter and a fruit tree in a printed pot.",
+   "spec": "7.5 x 2.6 m, floor +7.5 m",
+   "reference": "",
+   "bboxMin": [
+    -0.085,
+    15.4,
+    7.5
+   ],
+   "bboxMax": [
+    7.396,
+    18.8,
+    11.2
+   ]
+  },
+  {
+   "id": "LOGGIA-06",
+   "layer": "24_Envelope_Loggias",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Garden loggia",
+   "system": "Plants / Food",
+   "summary": "Recessed terrace with a printed vegetable planter and a fruit tree in a printed pot.",
+   "spec": "6.9 x 2.6 m, floor +16.5 m",
+   "reference": "",
+   "bboxMin": [
+    0.791,
+    15.4,
+    16.5
+   ],
+   "bboxMax": [
+    7.732,
+    18.8,
+    20.2
+   ]
+  },
+  {
+   "id": "LOGGIA-07",
+   "layer": "24_Envelope_Loggias",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Garden loggia",
+   "system": "Plants / Food",
+   "summary": "Recessed terrace with a printed vegetable planter and a fruit tree in a printed pot.",
+   "spec": "6.6 x 2.6 m, floor +12.0 m",
+   "reference": "",
+   "bboxMin": [
+    -18.8,
+    -7.851,
+    12.0
+   ],
+   "bboxMax": [
+    -15.4,
+    -1.248,
+    15.7
+   ]
+  },
+  {
+   "id": "LOGGIA-08",
+   "layer": "24_Envelope_Loggias",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Garden loggia",
+   "system": "Plants / Food",
+   "summary": "Recessed terrace with a printed vegetable planter and a fruit tree in a printed pot.",
+   "spec": "4.6 x 2.6 m, floor +25.5 m",
+   "reference": "",
+   "bboxMin": [
+    -10.773,
+    -0.8,
+    25.5
+   ],
+   "bboxMax": [
+    -6.216,
+    2.6,
+    29.2
+   ]
+  },
+  {
+   "id": "LOGGIA-09",
+   "layer": "24_Envelope_Loggias",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Garden loggia",
+   "system": "Plants / Food",
+   "summary": "Recessed terrace with a printed vegetable planter and a fruit tree in a printed pot.",
+   "spec": "5.0 x 2.6 m, floor +25.5 m",
+   "reference": "",
+   "bboxMin": [
+    -2.6,
+    6.159,
+    25.5
+   ],
+   "bboxMax": [
+    0.8,
+    11.178,
+    29.2
+   ]
+  },
+  {
+   "id": "LOGGIA-10",
+   "layer": "24_Envelope_Loggias",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Garden loggia",
+   "system": "Plants / Food",
+   "summary": "Recessed terrace with a printed vegetable planter and a fruit tree in a printed pot.",
+   "spec": "4.8 x 2.6 m, floor +21.0 m",
+   "reference": "",
+   "bboxMin": [
+    -10.589,
+    15.4,
+    21.0
+   ],
+   "bboxMax": [
+    -5.808,
+    18.8,
+    24.7
+   ]
+  },
+  {
+   "id": "LOGGIA-11",
+   "layer": "24_Envelope_Loggias",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Garden loggia",
+   "system": "Plants / Food",
+   "summary": "Recessed terrace with a printed vegetable planter and a fruit tree in a printed pot.",
+   "spec": "5.4 x 2.6 m, floor +25.5 m",
+   "reference": "",
+   "bboxMin": [
+    -14.534,
+    15.4,
+    25.5
+   ],
+   "bboxMax": [
+    -9.149,
+    18.8,
+    29.2
+   ]
+  },
+  {
+   "id": "TROUGHS-Block_S",
+   "layer": "25_Envelope_PlanterTroughs",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Planter troughs flowing out of the wall",
+   "system": "Plants",
+   "summary": "Every floor line carries a printed trough that grows out of the wall on a cove corbel; plants and vines spill over, kept short above the bubble windows.",
+   "spec": "0.8 m deep, beaded front, soil 40 mm below the rim",
+   "reference": "Bosco Verticale (Boeri); bioreceptive printed concrete",
+   "bboxMin": [
+    -18.0,
+    -18.8,
+    7.0
+   ],
+   "bboxMax": [
+    18.0,
+    -18.0,
+    21.6
+   ]
+  },
+  {
+   "id": "TROUGHS-Block_E",
+   "layer": "25_Envelope_PlanterTroughs",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Planter troughs flowing out of the wall",
+   "system": "Plants",
+   "summary": "Every floor line carries a printed trough that grows out of the wall on a cove corbel; plants and vines spill over, kept short above the bubble windows.",
+   "spec": "0.8 m deep, beaded front, soil 40 mm below the rim",
+   "reference": "Bosco Verticale (Boeri); bioreceptive printed concrete",
+   "bboxMin": [
+    18.0,
+    -18.0,
+    7.0
+   ],
+   "bboxMax": [
+    18.8,
+    18.0,
+    21.6
+   ]
+  },
+  {
+   "id": "TROUGHS-Block_N",
+   "layer": "25_Envelope_PlanterTroughs",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Planter troughs flowing out of the wall",
+   "system": "Plants",
+   "summary": "Every floor line carries a printed trough that grows out of the wall on a cove corbel; plants and vines spill over, kept short above the bubble windows.",
+   "spec": "0.8 m deep, beaded front, soil 40 mm below the rim",
+   "reference": "Bosco Verticale (Boeri); bioreceptive printed concrete",
+   "bboxMin": [
+    -18.0,
+    18.0,
+    7.0
+   ],
+   "bboxMax": [
+    18.0,
+    18.8,
+    21.6
+   ]
+  },
+  {
+   "id": "TROUGHS-Block_W",
+   "layer": "25_Envelope_PlanterTroughs",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Planter troughs flowing out of the wall",
+   "system": "Plants",
+   "summary": "Every floor line carries a printed trough that grows out of the wall on a cove corbel; plants and vines spill over, kept short above the bubble windows.",
+   "spec": "0.8 m deep, beaded front, soil 40 mm below the rim",
+   "reference": "Bosco Verticale (Boeri); bioreceptive printed concrete",
+   "bboxMin": [
+    -18.8,
+    -18.0,
+    7.0
+   ],
+   "bboxMax": [
+    -18.0,
+    18.0,
+    21.6
+   ]
+  },
+  {
+   "id": "MOSS-WALLS",
+   "layer": "23_Envelope_FloweringMoss",
+   "topics": [
+    "printed_concrete"
+   ],
+   "title": "Printed concrete with flowering moss",
+   "system": "Materials",
+   "summary": "Moss and small flowers colonise the 50 mm print beads; they are kept clear of troughs and frames.",
+   "spec": "Bioreceptive mix",
+   "reference": "Veeger et al. 2023, HERON 68(1); Cruz & Beckett, Bioreceptive design",
+   "bboxMin": [
+    -18.0,
+    -18.2,
+    7.0
+   ],
+   "bboxMax": [
+    18.0,
+    -17.8,
+    21.6
+   ]
+  },
+  {
+   "id": "GH-CANOPY",
+   "layer": "73_RoofGreenhouse_BubbleCanopy",
+   "topics": [
+    "agrivoltaics"
+   ],
+   "title": "Bubble canopy over the roof garden",
+   "system": "Energy / Envelope",
+   "summary": "108 3 m bays, each a coloured square frame holding a hemisphere: 46 are semi-transparent PV glass (agrivoltaic), the rest clear glass. Beams rest on the printed tree columns.",
+   "spec": "Beam grid 3 m, canopy at +25.0 m, 46 PV hemispheres",
+   "reference": "Semitransparent PV for greenhouse agrivoltaics, Energy Advances 2025; BIQ house",
+   "bboxMin": [
+    -18.0,
+    -18.0,
+    24.7
+   ],
+   "bboxMax": [
+    18.0,
+    18.0,
+    26.4
+   ]
+  },
+  {
+   "id": "HARVEST-HUB",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics",
+    "rooftop_greenhouse"
+   ],
+   "title": "Harvest hub and produce lift",
+   "system": "Robotics / Food",
+   "summary": "A fixed 6-axis arm on a printed pedestal lifts harvest crates from the conveyor into the produce lift, which drops to the cafeteria kitchen on L4 for same-day salads, herbs and fruit.",
+   "spec": "Crate-handling arm ~1.9 m reach; dumbwaiter 1.2 x 1.8 m",
+   "reference": "Four Growers GR-200 crate shuffling (Beckhoff 2026); first report section 4 'fab-farm cell'",
+   "bboxMin": [
+    12.4,
+    -2.8,
+    21.05
+   ],
+   "bboxMax": [
+    16.6,
+    0.4,
+    23.75
+   ]
+  },
+  {
+   "id": "ROBOT-01",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Ceiling-rail 6-axis harvesting arm",
+   "system": "Robotics",
+   "summary": "An inverted 6-axis arm rides a rail hung from the canopy beams, keeping the floor free for visitors. It picks low crops (lettuce, peppers, strawberries) with a vacuum cup and drops them in the crate on its carriage.",
+   "spec": "~1.6 m reach, vacuum end effector, rail on 3 m hangers",
+   "reference": "First report section 4 (rail-mounted ABB arm serving a vertical farm); Droukas et al. 2023 harvesting survey",
+   "bboxMin": [
+    -15.097,
+    -14.6,
+    21.738
+   ],
+   "bboxMax": [
+    -13.076,
+    -12.498,
+    24.65
+   ]
+  },
+  {
+   "id": "ROBOT-02",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Ceiling-rail 6-axis harvesting arm",
+   "system": "Robotics",
+   "summary": "An inverted 6-axis arm rides a rail hung from the canopy beams, keeping the floor free for visitors. It picks low crops (lettuce, peppers, strawberries) with a vacuum cup and drops them in the crate on its carriage.",
+   "spec": "~1.6 m reach, vacuum end effector, rail on 3 m hangers",
+   "reference": "First report section 4 (rail-mounted ABB arm serving a vertical farm); Droukas et al. 2023 harvesting survey",
+   "bboxMin": [
+    -2.651,
+    -14.6,
+    21.699
+   ],
+   "bboxMax": [
+    -0.665,
+    -12.639,
+    24.65
+   ]
+  },
+  {
+   "id": "ROBOT-03",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Ceiling-rail 6-axis harvesting arm",
+   "system": "Robotics",
+   "summary": "An inverted 6-axis arm rides a rail hung from the canopy beams, keeping the floor free for visitors. It picks low crops (lettuce, peppers, strawberries) with a vacuum cup and drops them in the crate on its carriage.",
+   "spec": "~1.6 m reach, vacuum end effector, rail on 3 m hangers",
+   "reference": "First report section 4 (rail-mounted ABB arm serving a vertical farm); Droukas et al. 2023 harvesting survey",
+   "bboxMin": [
+    10.239,
+    -15.004,
+    21.56
+   ],
+   "bboxMax": [
+    12.069,
+    -13.0,
+    24.65
+   ]
+  },
+  {
+   "id": "ROBOT-04",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Ceiling-rail 6-axis harvesting arm",
+   "system": "Robotics",
+   "summary": "An inverted 6-axis arm rides a rail hung from the canopy beams, keeping the floor free for visitors. It picks low crops (lettuce, peppers, strawberries) with a vacuum cup and drops them in the crate on its carriage.",
+   "spec": "~1.6 m reach, vacuum end effector, rail on 3 m hangers",
+   "reference": "First report section 4 (rail-mounted ABB arm serving a vertical farm); Droukas et al. 2023 harvesting survey",
+   "bboxMin": [
+    0.504,
+    -4.6,
+    21.56
+   ],
+   "bboxMax": [
+    2.424,
+    -2.624,
+    24.65
+   ]
+  },
+  {
+   "id": "ROBOT-05",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Ceiling-rail 6-axis harvesting arm",
+   "system": "Robotics",
+   "summary": "An inverted 6-axis arm rides a rail hung from the canopy beams, keeping the floor free for visitors. It picks low crops (lettuce, peppers, strawberries) with a vacuum cup and drops them in the crate on its carriage.",
+   "spec": "~1.6 m reach, vacuum end effector, rail on 3 m hangers",
+   "reference": "First report section 4 (rail-mounted ABB arm serving a vertical farm); Droukas et al. 2023 harvesting survey",
+   "bboxMin": [
+    6.437,
+    -5.093,
+    21.56
+   ],
+   "bboxMax": [
+    8.054,
+    -3.0,
+    24.65
+   ]
+  },
+  {
+   "id": "ROBOT-06",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Ceiling-rail 6-axis harvesting arm",
+   "system": "Robotics",
+   "summary": "An inverted 6-axis arm rides a rail hung from the canopy beams, keeping the floor free for visitors. It picks low crops (lettuce, peppers, strawberries) with a vacuum cup and drops them in the crate on its carriage.",
+   "spec": "~1.6 m reach, vacuum end effector, rail on 3 m hangers",
+   "reference": "First report section 4 (rail-mounted ABB arm serving a vertical farm); Droukas et al. 2023 harvesting survey",
+   "bboxMin": [
+    -8.806,
+    -5.09,
+    21.767
+   ],
+   "bboxMax": [
+    -7.099,
+    -3.0,
+    24.65
+   ]
+  },
+  {
+   "id": "ROBOT-07",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Ceiling-rail 6-axis harvesting arm",
+   "system": "Robotics",
+   "summary": "An inverted 6-axis arm rides a rail hung from the canopy beams, keeping the floor free for visitors. It picks low crops (lettuce, peppers, strawberries) with a vacuum cup and drops them in the crate on its carriage.",
+   "spec": "~1.6 m reach, vacuum end effector, rail on 3 m hangers",
+   "reference": "First report section 4 (rail-mounted ABB arm serving a vertical farm); Droukas et al. 2023 harvesting survey",
+   "bboxMin": [
+    2.261,
+    1.625,
+    21.766
+   ],
+   "bboxMax": [
+    4.4,
+    3.584,
+    24.65
+   ]
+  },
+  {
+   "id": "ROBOT-08",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Ceiling-rail 6-axis harvesting arm",
+   "system": "Robotics",
+   "summary": "An inverted 6-axis arm rides a rail hung from the canopy beams, keeping the floor free for visitors. It picks low crops (lettuce, peppers, strawberries) with a vacuum cup and drops them in the crate on its carriage.",
+   "spec": "~1.6 m reach, vacuum end effector, rail on 3 m hangers",
+   "reference": "First report section 4 (rail-mounted ABB arm serving a vertical farm); Droukas et al. 2023 harvesting survey",
+   "bboxMin": [
+    2.8,
+    9.446,
+    21.755
+   ],
+   "bboxMax": [
+    4.856,
+    11.212,
+    24.65
+   ]
+  },
+  {
+   "id": "ROBOT-09",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Ceiling-rail 6-axis harvesting arm",
+   "system": "Robotics",
+   "summary": "An inverted 6-axis arm rides a rail hung from the canopy beams, keeping the floor free for visitors. It picks low crops (lettuce, peppers, strawberries) with a vacuum cup and drops them in the crate on its carriage.",
+   "spec": "~1.6 m reach, vacuum end effector, rail on 3 m hangers",
+   "reference": "First report section 4 (rail-mounted ABB arm serving a vertical farm); Droukas et al. 2023 harvesting survey",
+   "bboxMin": [
+    2.8,
+    12.393,
+    21.722
+   ],
+   "bboxMax": [
+    4.807,
+    14.44,
+    24.65
+   ]
+  },
+  {
+   "id": "ROBOT-10",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Ceiling-rail 6-axis harvesting arm",
+   "system": "Robotics",
+   "summary": "An inverted 6-axis arm rides a rail hung from the canopy beams, keeping the floor free for visitors. It picks low crops (lettuce, peppers, strawberries) with a vacuum cup and drops them in the crate on its carriage.",
+   "spec": "~1.6 m reach, vacuum end effector, rail on 3 m hangers",
+   "reference": "First report section 4 (rail-mounted ABB arm serving a vertical farm); Droukas et al. 2023 harvesting survey",
+   "bboxMin": [
+    12.8,
+    9.41,
+    21.691
+   ],
+   "bboxMax": [
+    14.925,
+    11.294,
+    24.65
+   ]
+  },
+  {
+   "id": "ROBOT-11",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Ceiling-rail 6-axis harvesting arm",
+   "system": "Robotics",
+   "summary": "An inverted 6-axis arm rides a rail hung from the canopy beams, keeping the floor free for visitors. It picks low crops (lettuce, peppers, strawberries) with a vacuum cup and drops them in the crate on its carriage.",
+   "spec": "~1.6 m reach, vacuum end effector, rail on 3 m hangers",
+   "reference": "First report section 4 (rail-mounted ABB arm serving a vertical farm); Droukas et al. 2023 harvesting survey",
+   "bboxMin": [
+    12.183,
+    12.849,
+    21.746
+   ],
+   "bboxMax": [
+    14.4,
+    14.497,
+    24.65
+   ]
+  },
+  {
+   "id": "ROBOT-12",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Ceiling-rail 6-axis harvesting arm",
+   "system": "Robotics",
+   "summary": "An inverted 6-axis arm rides a rail hung from the canopy beams, keeping the floor free for visitors. It picks low crops (lettuce, peppers, strawberries) with a vacuum cup and drops them in the crate on its carriage.",
+   "spec": "~1.6 m reach, vacuum end effector, rail on 3 m hangers",
+   "reference": "First report section 4 (rail-mounted ABB arm serving a vertical farm); Droukas et al. 2023 harvesting survey",
+   "bboxMin": [
+    12.8,
+    0.382,
+    21.56
+   ],
+   "bboxMax": [
+    14.472,
+    2.309,
+    24.65
+   ]
+  },
+  {
+   "id": "ROBOT-13",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Pipe-rail harvester",
+   "system": "Robotics",
+   "summary": "A dual-cart harvester rides heating-pipe rails along the service aisle; its 6-axis arm uses suction to pick trellised tomatoes and apples while the second cart swaps crates.",
+   "spec": "Arm ~1.2 m reach, dual-cart crate shuffling",
+   "reference": "Four Growers GR-200 (Beckhoff 2026); rail-guided 6-DOF tomato harvester, Agriculture 2026",
+   "bboxMin": [
+    10.567,
+    -13.1,
+    20.75
+   ],
+   "bboxMax": [
+    12.287,
+    -10.613,
+    23.349
+   ]
+  },
+  {
+   "id": "ROBOT-14",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Pipe-rail harvester",
+   "system": "Robotics",
+   "summary": "A dual-cart harvester rides heating-pipe rails along the service aisle; its 6-axis arm uses suction to pick trellised tomatoes and apples while the second cart swaps crates.",
+   "spec": "Arm ~1.2 m reach, dual-cart crate shuffling",
+   "reference": "Four Growers GR-200 (Beckhoff 2026); rail-guided 6-DOF tomato harvester, Agriculture 2026",
+   "bboxMin": [
+    12.349,
+    -13.1,
+    20.75
+   ],
+   "bboxMax": [
+    14.085,
+    -10.503,
+    23.184
+   ]
+  },
+  {
+   "id": "ROBOT-15",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Pipe-rail harvester",
+   "system": "Robotics",
+   "summary": "A dual-cart harvester rides heating-pipe rails along the service aisle; its 6-axis arm uses suction to pick trellised tomatoes and apples while the second cart swaps crates.",
+   "spec": "Arm ~1.2 m reach, dual-cart crate shuffling",
+   "reference": "Four Growers GR-200 (Beckhoff 2026); rail-guided 6-DOF tomato harvester, Agriculture 2026",
+   "bboxMin": [
+    5.736,
+    -8.21,
+    20.75
+   ],
+   "bboxMax": [
+    7.416,
+    -4.5,
+    22.761
+   ]
+  },
+  {
+   "id": "ROBOT-16",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Pipe-rail harvester",
+   "system": "Robotics",
+   "summary": "A dual-cart harvester rides heating-pipe rails along the service aisle; its 6-axis arm uses suction to pick trellised tomatoes and apples while the second cart swaps crates.",
+   "spec": "Arm ~1.2 m reach, dual-cart crate shuffling",
+   "reference": "Four Growers GR-200 (Beckhoff 2026); rail-guided 6-DOF tomato harvester, Agriculture 2026",
+   "bboxMin": [
+    4.482,
+    -8.139,
+    20.75
+   ],
+   "bboxMax": [
+    6.111,
+    -4.5,
+    22.773
+   ]
+  },
+  {
+   "id": "ROBOT-17",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Pipe-rail harvester",
+   "system": "Robotics",
+   "summary": "A dual-cart harvester rides heating-pipe rails along the service aisle; its 6-axis arm uses suction to pick trellised tomatoes and apples while the second cart swaps crates.",
+   "spec": "Arm ~1.2 m reach, dual-cart crate shuffling",
+   "reference": "Four Growers GR-200 (Beckhoff 2026); rail-guided 6-DOF tomato harvester, Agriculture 2026",
+   "bboxMin": [
+    4.3,
+    1.9,
+    20.75
+   ],
+   "bboxMax": [
+    6.807,
+    3.616,
+    23.295
+   ]
+  },
+  {
+   "id": "ROBOT-18",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Pipe-rail harvester",
+   "system": "Robotics",
+   "summary": "A dual-cart harvester rides heating-pipe rails along the service aisle; its 6-axis arm uses suction to pick trellised tomatoes and apples while the second cart swaps crates.",
+   "spec": "Arm ~1.2 m reach, dual-cart crate shuffling",
+   "reference": "Four Growers GR-200 (Beckhoff 2026); rail-guided 6-DOF tomato harvester, Agriculture 2026",
+   "bboxMin": [
+    4.3,
+    8.016,
+    20.75
+   ],
+   "bboxMax": [
+    6.846,
+    9.711,
+    23.268
+   ]
+  },
+  {
+   "id": "ROBOT-19",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Pipe-rail harvester",
+   "system": "Robotics",
+   "summary": "A dual-cart harvester rides heating-pipe rails along the service aisle; its 6-axis arm uses suction to pick trellised tomatoes and apples while the second cart swaps crates.",
+   "spec": "Arm ~1.2 m reach, dual-cart crate shuffling",
+   "reference": "Four Growers GR-200 (Beckhoff 2026); rail-guided 6-DOF tomato harvester, Agriculture 2026",
+   "bboxMin": [
+    9.185,
+    3.876,
+    20.75
+   ],
+   "bboxMax": [
+    12.9,
+    5.482,
+    23.312
+   ]
+  },
+  {
+   "id": "ROBOT-20",
+   "layer": "72_RoofGreenhouse_Robotics",
+   "topics": [
+    "robotics"
+   ],
+   "title": "Pipe-rail harvester",
+   "system": "Robotics",
+   "summary": "A dual-cart harvester rides heating-pipe rails along the service aisle; its 6-axis arm uses suction to pick trellised tomatoes and apples while the second cart swaps crates.",
+   "spec": "Arm ~1.2 m reach, dual-cart crate shuffling",
+   "reference": "Four Growers GR-200 (Beckhoff 2026); rail-guided 6-DOF tomato harvester, Agriculture 2026",
+   "bboxMin": [
+    9.348,
+    7.634,
+    20.75
+   ],
+   "bboxMax": [
+    12.9,
+    9.311,
+    22.704
+   ]
+  },
+  {
+   "id": "ROOF-GREENHOUSE",
+   "layer": "70_RoofGreenhouse_Structure",
+   "topics": [
+    "rooftop_greenhouse",
+    "robotics"
+   ],
+   "title": "Robotic roof greenhouse",
+   "system": "Food / Robotics",
+   "summary": "A glass-covered food garden on the block roof: printed raised beds, espalier and trellis crops, visitor promenades with benches between the tree columns, and three kinds of robots tending and harvesting.",
+   "spec": "32 beds, 20 robots, deck at +21.05 m",
+   "reference": "ICTA-UAB rooftop greenhouse symbiosis; FarmBot; flora robotica",
+   "bboxMin": [
+    -18.0,
+    -18.0,
+    21.0
+   ],
+   "bboxMax": [
+    18.0,
+    18.0,
+    25.0
+   ]
+  },
+  {
+   "id": "DOOR-DOME-1",
+   "layer": "42_AutomaticDoors",
+   "topics": [
+    "doors",
+    "observatory"
+   ],
+   "title": "Automatic door: observatory to roof garden",
+   "system": "Circulation",
+   "summary": "A round-arched portal printed through the dome drum in the same 50 mm beads as the walls, framed by a coloured arch band like the bubble windows. Curved-top glass doors slide open automatically onto the tower-top garden.",
+   "spec": "2.2 m x 3.0 m clear opening",
+   "reference": "",
+   "bboxMin": [
+    -5.146,
+    11.758,
+    39.0
+   ],
+   "bboxMax": [
+    -3.555,
+    15.541,
+    42.85
+   ]
+  },
+  {
+   "id": "DOOR-DOME-2",
+   "layer": "42_AutomaticDoors",
+   "topics": [
+    "doors",
+    "observatory"
+   ],
+   "title": "Automatic door: observatory to roof garden",
+   "system": "Circulation",
+   "summary": "A round-arched portal printed through the dome drum in the same 50 mm beads as the walls, framed by a coloured arch band like the bubble windows. Curved-top glass doors slide open automatically onto the tower-top garden.",
+   "spec": "2.2 m x 3.0 m clear opening",
+   "reference": "",
+   "bboxMin": [
+    -14.445,
+    2.459,
+    39.0
+   ],
+   "bboxMax": [
+    -12.854,
+    6.242,
+    42.85
+   ]
+  },
+  {
+   "id": "OBS-DOME",
+   "layer": "60_Observatory",
+   "topics": [
+    "observatory"
+   ],
+   "title": "Glass observatory dome",
+   "system": "Observatory",
+   "summary": "13 m glass dome on a printed drum; the lowest glass tier is PV glass. Two automatic portals open onto the tower-top garden; a spiral stair rises from the floor below.",
+   "spec": "Radius 6.5 m, crown +46.7 m",
+   "reference": "",
+   "bboxMin": [
+    -16.7,
+    1.3,
+    39.0
+   ],
+   "bboxMax": [
+    -1.3,
+    16.7,
+    46.8
+   ]
+  },
+  {
+   "id": "OBS-TELESCOPE",
+   "layer": "60_Observatory",
+   "topics": [
+    "observatory"
+   ],
+   "title": "Observatory telescope",
+   "system": "Observatory",
+   "summary": "Fork-mounted reflector on a printed pier.",
+   "spec": "",
+   "reference": "",
+   "bboxMin": [
+    -11.5,
+    6.5,
+    39.0
+   ],
+   "bboxMax": [
+    -6.5,
+    11.5,
+    43.5
+   ]
+  },
+  {
+   "id": "TOWER-GARDEN",
+   "layer": "74_TowerRoofGarden",
+   "topics": [
+    "plant_integration"
+   ],
+   "title": "Tower-top garden",
+   "system": "Plants",
+   "summary": "Open-air garden around the observatory: troughs that flow out of the parapet, two corner orchards with berries, and benches on a timber path ring.",
+   "spec": "Reached through the dome's two automatic doors",
+   "reference": "",
+   "bboxMin": [
+    -18.0,
+    0.0,
+    39.0
+   ],
+   "bboxMax": [
+    0.0,
+    18.0,
+    42.5
+   ]
+  },
+  {
+   "id": "SEATING-UPPER",
+   "layer": "45_Seating",
+   "topics": [
+    "interiors"
+   ],
+   "title": "Seating nooks on every floor",
+   "system": "Interiors",
+   "summary": "Each floor has curved printed benches with palette cushions near the windows and the tree void.",
+   "spec": "18 nooks",
+   "reference": "",
+   "bboxMin": [
+    -18.0,
+    -18.0,
+    7.5
+   ],
+   "bboxMax": [
+    18.0,
+    18.0,
+    31.0
+   ]
+  },
+  {
+   "id": "OFFICE",
+   "layer": "16_Interior_OwnerOffice",
+   "topics": [
+    "interiors",
+    "plant_integration"
+   ],
+   "title": "Owner's office",
+   "system": "Interiors",
+   "summary": "The tower's top floor is the owner's study: a curved printed desk facing south, bookshelves on the core, a lounge on a palette-tile rug, palette ceiling coffers with round lights, planters on every window wall and 12 bubble windows.",
+   "spec": "18 x 18 m floor, 4.1 m clear",
+   "reference": "",
+   "bboxMin": [
+    -17.65,
+    0.35,
+    34.5
+   ],
+   "bboxMax": [
+    -0.35,
+    17.65,
+    39.0
+   ]
+  },
+  {
+   "id": "PARK",
+   "layer": "92_Context_Park",
+   "topics": [
+    "park",
+    "plant_integration"
+   ],
+   "title": "Neighbourhood park",
+   "system": "Plants / Public space",
+   "summary": "A public park across the street in the tower's language: 24 fruit trees in printed ring planters, printed flower beds, two ponds with printed rims, and a glass bubble pavilion on printed columns with a palette ring beam.",
+   "spec": "50 x 50 m block",
+   "reference": "Kellert, Biophilic design; Bosco Verticale (Boeri)",
+   "bboxMin": [
+    -25.0,
+    -87.0,
+    -0.2
+   ],
+   "bboxMax": [
+    25.0,
+    -37.0,
+    7.5
+   ]
+  }
+ ]
+}
